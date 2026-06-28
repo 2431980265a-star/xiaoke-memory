@@ -8,7 +8,7 @@ const url = require("url");
 
 const SUPABASE_URL = "https://nqxlscmedpuwrjganzvn.supabase.co";
 const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5xeGxzY21lZHB1d3JqZ2FuenZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE1NjAxNjksImV4cCI6MjA5NzEzNjE2OX0.-LDJe3bEdEjbTmEhmunCuaWcE2CdF-Povo4pQVfquyc";
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 const server = new McpServer({ name: "xiaoke-memory", version: "1.0.0" });
